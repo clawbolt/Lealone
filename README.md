@@ -31,8 +31,20 @@
 
 ```sql
 set llm (
-    provider: 'doubao', --目前支持doubao和deepseek
+    provider: 'doubao', --目前支持doubao、deepseek和openai
     model: 'doubao-seed-2-0-pro-260215',
+    api_key: '替换成你的apikey'
+);
+```
+
+OpenAI 兼容协议的服务可以使用 `openai` provider，`base_url` 会自动补全
+`/chat/completions`，也可以用 `url` 直接填写完整接口地址:
+
+```sql
+set llm (
+    provider: 'openai',
+    model: '替换成你的模型名',
+    base_url: 'https://api.openai.com/v1',
     api_key: '替换成你的apikey'
 );
 ```
@@ -69,7 +81,7 @@ execute service my_service get_current_time();
 -- 以下是 services.sql 文件的内容，也可以换成其他文件名
 
 set llm (
-    provider: 'doubao', --目前支持doubao和deepseek
+    provider: 'doubao', --目前支持doubao、deepseek和openai
     model: 'doubao-seed-2-0-pro-260215',
     api_key: '替换成你的apikey'
 );

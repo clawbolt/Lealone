@@ -1,2 +1,3 @@
 com.lealone.agent.provider.DoubaoCodeAgent
 com.lealone.agent.provider.DeepSeekCodeAgent
+com.lealone.agent.provider.OpenAICompatibleCodeAgent
